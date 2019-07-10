@@ -35,4 +35,17 @@ Github repository:
 * Create an account
 * Share the email address for your account with me - [bill@finndigital.com](mailto:bill@finndigital.com), I’ll add you to the account
 
+## Bundling the app to run
+
+_under development_
+
+## Running locally
+
+1. Copy site files to \user\Sites\
+
+2. Open Terminal on Mac
+
+3. In Terminal, go to:   cd sites/hfe-experience
+
+4. Use terminal command **rails s** to start the local server and view the app at http://localhost:3000
 
