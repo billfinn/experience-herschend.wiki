@@ -2,6 +2,7 @@ Welcome to the experience-herschend wiki! Let's get started on setting up your l
 
 ## Download the repository zipped files
 
+[https://github.com/billfinn/experience-herschend/archive/master.zip](https://github.com/billfinn/experience-herschend/archive/master.zip)
 
 ## Set up local environment
 
