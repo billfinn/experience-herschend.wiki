@@ -1,6 +1,6 @@
 Welcome to the experience-herschend wiki! Let's get started on setting up your local environment.
 
-## Getting Started
+## Set up local environment
 
 Set up Ruby on Rails for Mac with a local server environment.
 [https://gorails.com/setup/osx/10.14-mojave](https://gorails.com/setup/osx/10.14-mojave)
@@ -11,13 +11,13 @@ Get setup for Heroku
 Github repository:
 [https://github.com/billfinn/experience-herschend ](https://github.com/billfinn/experience-herschend )
 
-### Software for working
+# Software for working
 
 * Terminal (on your Mac)
 * Visual Studio Code (free)
 * [Postico](https://eggerapps.at/postico/) (PostgreSQL, free version) 
 
-### Hosting
+# Hosting
 
 **Heroku**
 [https://heroku.com](https://heroku.com)
