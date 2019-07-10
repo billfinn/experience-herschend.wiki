@@ -17,7 +17,7 @@ Github repository:
 ## Software for working
 
 * Terminal (on your Mac)
-* Visual Studio Code (free)
+* [Visual Studio Code](https://code.visualstudio.com/) (free)
 * [Postico](https://eggerapps.at/postico/) (PostgreSQL, free version) 
 
 ## Hosting
