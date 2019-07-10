@@ -11,13 +11,13 @@ Get setup for Heroku
 Github repository:
 [https://github.com/billfinn/experience-herschend ](https://github.com/billfinn/experience-herschend )
 
-# Software for working
+## Software for working
 
 * Terminal (on your Mac)
 * Visual Studio Code (free)
 * [Postico](https://eggerapps.at/postico/) (PostgreSQL, free version) 
 
-# Hosting
+## Hosting
 
 **Heroku**
 [https://heroku.com](https://heroku.com)
