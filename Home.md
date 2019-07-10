@@ -9,13 +9,14 @@ Welcome to the experience-herschend wiki! Let's get started on setting up your l
 ## Set up local environment
 
 Set up Ruby on Rails for Mac with a local server environment.
-[https://gorails.com/setup/osx/10.14-mojave](https://gorails.com/setup/osx/10.14-mojave)
+* [https://gorails.com/setup/osx/10.14-mojave](https://gorails.com/setup/osx/10.14-mojave)
 
 Get setup for Heroku
-[https://devcenter.heroku.com/articles/getting-started-with-rails5#local-workstation-setup](https://devcenter.heroku.com/articles/getting-started-with-rails5#local-workstation-setup)
+* [https://devcenter.heroku.com/articles/getting-started-with-rails5#local-workstation-setup](https://devcenter.heroku.com/articles/getting-started-with-rails5#local-workstation-setup)
 
 Github repository:
-[https://github.com/billfinn/experience-herschend ](https://github.com/billfinn/experience-herschend )
+
+* [https://github.com/billfinn/experience-herschend ](https://github.com/billfinn/experience-herschend )
 
 ## Software for working
 
