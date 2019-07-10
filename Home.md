@@ -21,7 +21,8 @@ Github repository:
 
 * Terminal (on your Mac)
 * [Visual Studio Code](https://code.visualstudio.com/) (free)
-* [Postico](https://eggerapps.at/postico/) (PostgreSQL, free version) 
+* [Postico](https://eggerapps.at/postico/) (PostgreSQL, free version) useful for working with and updating the database on a ongoing basis
+* [pgAdmin](https://www.pgadmin.org/) - useful for local environment database administration
 
 ## Hosting
 
