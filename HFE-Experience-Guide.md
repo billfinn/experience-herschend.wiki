@@ -1,5 +1,3 @@
-# HFE Experience Guide
-
 Welcome to the experience-herschend wiki! Let's get started on setting up your local environment.
 
 ## Getting Started
@@ -21,13 +19,16 @@ Github repository:
 
 ### Hosting
 
-Heroku [https://heroku.com](https://heroku.com)
-- Setup your own personal account
-- Provide the email address used to bill@finndigital.com
-- I’ll add you as a collaborator on the current app
-- Once you’re comfortable/setup, we can talk about transferring the app to an RP account 
+**Heroku**
+[https://heroku.com](https://heroku.com)
+* Setup your own personal account
+* Provide the email address used to bill@finndigital.com
+* I’ll add you as a collaborator on the current app
+* Once you’re comfortable/setup, we can talk about transferring the app to an RP account 
 
-Amazon S3
+**Amazon S3**
 [https://aws.amazon.com/s3/getting-started/](https://aws.amazon.com/s3/getting-started/)
-Create an account
-Share the email address for your account with me - bill@finndigital.com, I’ll add you to the account
+* Create an account
+* Share the email address for your account with me - [bill@finndigital.com](mailto:bill@finndigital.com), I’ll add you to the account
+
+
