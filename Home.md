@@ -1,0 +1,33 @@
+# HFE Experience Guide
+
+Welcome to the experience-herschend wiki! Let's get started on setting up your local environment.
+
+## Getting Started
+
+Set up Ruby on Rails for Mac with a local server environment.
+[https://gorails.com/setup/osx/10.14-mojave](https://gorails.com/setup/osx/10.14-mojave)
+
+Get setup for Heroku
+[https://devcenter.heroku.com/articles/getting-started-with-rails5#local-workstation-setup](https://devcenter.heroku.com/articles/getting-started-with-rails5#local-workstation-setup)
+
+Github repository:
+[https://github.com/billfinn/experience-herschend ](https://github.com/billfinn/experience-herschend )
+
+### Software for working
+
+* Terminal (on your Mac)
+* Visual Studio Code (free)
+* [Postico](https://eggerapps.at/postico/) (PostgreSQL, free version) 
+
+### Hosting
+
+Heroku [https://heroku.com](https://heroku.com)
+- Setup your own personal account
+- Provide the email address used to bill@finndigital.com
+- I’ll add you as a collaborator on the current app
+- Once you’re comfortable/setup, we can talk about transferring the app to an RP account 
+
+Amazon S3
+[https://aws.amazon.com/s3/getting-started/](https://aws.amazon.com/s3/getting-started/)
+Create an account
+Share the email address for your account with me - bill@finndigital.com, I’ll add you to the account
